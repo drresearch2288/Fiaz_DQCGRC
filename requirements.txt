@@ -1,0 +1,7 @@
+PyWavelets
+scikit-learn
+pandas
+scipy
+matplotlib
+joblib
+requests
